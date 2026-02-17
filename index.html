@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment_JS (Ch-38 - 42)</title>
+</head>
+<body>
+    <!-- <p id="res"></p> -->
+
+<!-- <a href="#" onclick="showAlert()">Click me!</a> -->
+
+<style>
+    img {
+      width: 150px;
+      margin: 10px;
+      cursor: pointer;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+    }
+    img:hover {
+      border-color: #007bff;
+    }
+  </style>
+
+
+  <h2>Click on a mobile to see message</h2>
+
+  <!-- Mobile images with onclick -->
+  <img src="./mobile_images/mob1.webp" 
+       alt="iPhone" 
+       onclick="showMessage('You clicked on iPhone!')">
+
+  <img src="./mobile_images/mob2.webp" 
+       alt="Samsung" 
+       onclick="showMessage('You clicked on Samsung!')">
+
+  <img src="./mobile_images/mob3.webp" 
+       alt="Pixel" 
+       onclick="showMessage('You clicked on Google Pixel!')">
+
+    <img src="./mobile_images/mob4.webp" 
+       alt="Pixel" 
+       onclick="showMessage('You clicked on Google Pixel!')">
+
+       <style>
+    table {
+      border-collapse: collapse;
+      width: 70%;
+      margin: 20px auto;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    button {
+      padding: 5px 10px;
+      cursor: pointer;
+      }
+  </style>
+
+  <h2 style="text-align:center;">Student Records</h2>
+
+<table id="studentTable">
+  <thead>
+    <tr>
+      <th>Index</th>
+      <th>Name</th>
+      <th>Class</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Student rows will be inserted here dynamically -->
+  </tbody>
+</table>
+
+<!-- Answer-4 -->
+
+  
+  <style>
+    img {
+      width: 300px;
+      height: auto;
+      cursor: pointer;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+    }
+  </style>
+
+  <h2>Hover over the image to change it</h2>
+
+  <img id="myImage" 
+     src="https://upload.wikimedia.org/wikipedia/commons/3/3e/IPhone_12_Pro.png" 
+     alt="Mobile"
+     onmouseover="changeImage()" 
+     onmouseout="resetImage()">
+
+     <!-- Answer-5 -->
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #counter {
+      font-size: 48px;
+      margin: 20px 0;
+    }
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      margin: 5px;
+      cursor: pointer;
+    }
+  </style>
+  <h2>Simple Counter</h2>
+
+<div id="counter">0</div>
+
+<button onclick="increase()">Increase</button>
+<button onclick="decrease()">Decrease</button>
+
+
+
+
+<!-- // ***************************Assignment_JS (Ch-49 - 52) (EVENTS)******************************* -->
+
+                            <!-- Answer-1 -->
+ <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+    h2 {
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 10px 20px;
+       cursor: pointer;
+      font-size: 16px;
+    }
+    #output {
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #007bff;
+      border-radius: 8px;
+      background-color: #f0f8ff;
+    }
+  </style>
+
+  <h2>Signup Form</h2>
+
+<form id="signupForm">
+  <label for="name">Full Name:</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" required>
+
+  <label for="age">Age:</label>
+  <input type="number" id="age" name="age" required>
+
+  <button type="submit">Submit</button>
+</form>
+
+<div id="output"></div>
+
+<!-- Answer-2 -->
+ <style>
+    .item {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin: 20px;
+      border-radius: 8px;
+      max-width: 500px;
+    }
+    .more-text {
+      display: none; /* Hide full text initially */
+    }
+    button {
+      margin-top: 10px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+  <h2>Item Details</h2>
+
+<div class="item">
+  <h3>Item 1: Smart Phone</h3>
+  <p>
+    This is a high-quality smartphone with amazing features.
+    <span class="more-text">
+      It has a 6.5-inch display, 128GB storage, 6GB RAM, and a powerful battery lasting up to 2 days. The camera quality is top-notch, perfect for photography enthusiasts.
+    </span>
+  </p>
+  <button onclick="toggleReadMore(this)">Read more</button>
+</div>
+
+<div class="item">
+  <h3>Item 2: Laptop</h3>
+  <p>
+    This is a lightweight laptop suitable for students.
+    <span class="more-text">
+         It comes with Intel i5 processor, 8GB RAM, 512GB SSD, and a full HD display. Battery backup is 10 hours, and it has fast charging support. Perfect for online classes and office work.
+    </span>
+  </p>
+  <button onclick="toggleReadMore(this)">Read more</button>
+</div>
+
+<!-- Answer-3 -->
+ <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: 20px 0;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    input, button {
+      padding: 5px 10px;
+      margin: 5px 0;
+    }
+    #editForm {
+      display: none;
+      border: 1px solid #007bff;
+      padding: 10px;
+      margin-top: 20px;
+      width: 300px;
+      border-radius: 8px;
+    }
+  </style>
+  <h2>Add Student</h2>
+<form id="addForm">
+  <input type="text" id="name" placeholder="Name" required>
+  <input type="number" id="age" placeholder="Age" required>
+  <input type="text" id="class" placeholder="Class" required>
+  <button type="submit">Add Student</button>
+</form>
+
+<h2>Student Records</h2>
+<table id="studentTable">
+  <thead>
+    <tr>
+      <th>Index</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Class</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Rows will be added dynamically -->
+  </tbody>
+</table>
+<div id="editForm">
+  <h3>Edit Student</h3>
+  <input type="text" id="editName" placeholder="Name" required>
+  <input type="number" id="editAge" placeholder="Age" required>
+  <input type="text" id="editClass" placeholder="Class" required>
+  <button onclick="saveEdit()">Save</button>
+  <button onclick="cancelEdit()">Cancel</button>
+</div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
